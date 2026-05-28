@@ -1,0 +1,9 @@
+flask
+flask-cors
+pymongo
+python-dotenv
+pdfminer.six
+docx2txt
+scikit-learn
+numpy
+python-dotenv
